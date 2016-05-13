@@ -38,11 +38,11 @@ package.json
 
 terminal 測試結果
 
-<img src="http://www.checkme.tw/wordpress/wp-content/uploads/2016/02/terminal＿result.png" alt="terminal＿result" width="503" height="552" class="alignnone size-full wp-image-1593" />
+<img src="https://dl.dropboxusercontent.com/u/64049607/blogImg/testingB.png" alt="terminal＿result" width="503" height="552" class="alignnone size-full wp-image-1593" />
 
 browser 測試結果
 
-<img src="http://www.checkme.tw/wordpress/wp-content/uploads/2016/02/briwser_result.png" alt="briwser_result" width="495" height="658" class="alignnone size-full wp-image-1592" />
+<img src="https://dl.dropboxusercontent.com/u/64049607/blogImg/testingA.png" alt="briwser_result" width="495" height="658" class="alignnone size-full wp-image-1592" />
 
 測試目標是 **redux**，所以別忘了安裝 redux。
 
